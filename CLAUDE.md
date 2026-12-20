@@ -30,6 +30,7 @@ Formato de `queue/*.json`:
 - Hashtags en una sola línea al final: 6–7. Juego/franquicia + empresa + genéricos (`#gamers #noticias #juegos`). Sin duplicar variantes (`#gamer`/`#gamers`).
 - Nunca usar el país de origen, la nacionalidad o la etnia de nadie (personas, estudios, organizadores) como argumento de credibilidad ni como dato de color: es un prejuicio y puede leerse como xenofobia. A un medio, premio o estudio se lo juzga por quién lo organiza, su trayectoria y quién lo respalda.
 - Analizar antes de redactar: no repetir la nota. Preguntarse qué tan importante es de verdad, qué contexto falta (otras fuentes, otros premios o fechas), si el título de la fuente es clickbait y cuál es el ángulo propio para el público argentino.
+- Contrastar siempre con al menos una segunda fuente independiente antes de proponer el posteo, y buscar si existe un hecho mayor que cambie el sentido de la noticia (ej.: un premio menor no se cuenta sin decir qué pasó en el premio principal). Si la fuente única es dudosa, decirlo o no publicar. Si se publicó algo que resultó engañoso, avisar al dueño de inmediato.
 - Nunca inventar datos: todo sale de la fuente linkeada en la candidata. Si hay rumor, decirlo como rumor.
 
 ## Secrets (GitHub) y local
