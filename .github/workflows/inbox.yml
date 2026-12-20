@@ -1,0 +1,22 @@
+name: inbox
+on:
+  schedule:
+    - cron: '0 12 * * *' # 09:00 Argentina
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  inbox:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node scripts/inbox.mjs
+      - name: commit
+        run: |
+          git config user.name "multijugador-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add inbox state
+          git diff --cached --quiet || (git commit -m "inbox: candidatas $(date -u +%F)" && git push)

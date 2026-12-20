@@ -1,0 +1,28 @@
+name: publish
+on:
+  push:
+    branches: [main]
+    paths: ['queue/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: publish
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node scripts/publish.mjs
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+      - name: commit
+        run: |
+          git config user.name "multijugador-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add queue published
+          git diff --cached --quiet || (git commit -m "publicado $(date -u +%F)" && git push)
