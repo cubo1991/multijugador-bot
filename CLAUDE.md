@@ -15,6 +15,7 @@ Formato de `queue/*.json`:
 { "caption": "texto + hashtags", "image": "media/AAAA-MM-DD-slug.jpg", "approved": false }
 ```
 - Imagen de la card: `python scripts/card.py <url de la nota o imagen> media/AAAA-MM-DD-slug.jpg [verde|azul]` (Pillow, solo local) mete la foto de la noticia en la ventana del fondo de marca y exporta 1080x1080. Usa el `og:image` de la nota; verificar que sea nítida y que no sea un logo.
+- **Reel** (video vertical): `python scripts/reel.py <url de la nota o imagen> media/AAAA-MM-DD-slug.mp4 [verde|azul]` (ffmpeg + Pillow, solo local) arma 8 s con la foto en zoom lento y el logo. En el JSON se usa `"video": "media/x.mp4"` en lugar de `"image"`. El publicador lo sube como REELS (también aparece en el feed). Es mp4/mov, H.264, ≤ ~10 MB para no inflar el repo. Todavía sin sonido ni texto en pantalla.
 - La imagen tiene que ser **JPEG** y estar commiteada en `media/` (el repo debe ser público para que Instagram la lea desde raw.githubusercontent.com) o ser una URL https pública.
 - Probar sin publicar: `DRY_RUN=1 node --env-file=.env scripts/publish.mjs`.
 - Frecuencia objetivo: 1 por día. No encolar más de 1 aprobado a la vez.
@@ -41,6 +42,7 @@ Formato de `queue/*.json`:
 Logos y fondos de feed en el Drive compartido "Multijugador" → carpeta "Marca" (Marca AZUL/VERDE, Fondo Noticias Feed Azul/Verde). Colores: azul oscuro y verde agua, patrón gamer.
 
 ## Pendiente
-- Carruseles y reels: hoy `publish.mjs` solo publica una imagen. Requiere contenedores hijos + `media_type=CAROUSEL` / `REELS` y video en URL pública. A diseñar.
+- Reels: soportados (`video` en el JSON), pero **sin probar contra la API real** hasta el primer reel aprobado. Mejoras: texto en pantalla, música libre de derechos, varias imágenes.
+- Carruseles: falta `media_type=CAROUSEL` con contenedores hijos en `publish.mjs`.
 - Plan de comunicación y tendencias del sector gaming (lo pidió el dueño; se hace después de la plantilla).
 - Fuera de alcance por ahora: respuestas a comentarios.
