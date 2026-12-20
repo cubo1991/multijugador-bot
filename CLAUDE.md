@@ -25,7 +25,7 @@ Formato de `queue/*.json`:
 - Una lectura propia de la noticia ("no deja claro quién tendrá los derechos").
 - Cierre con expectativa ("Esperamos que se aclare… mientras tanto, a esperar").
 - 120–200 palabras.
-- Citar la fuente **dentro del texto** ("Según informó Nintenderos…", "De acuerdo con IGN…"), atribuyendo cada bloque de datos, y marcar como "nuestra lectura" lo que es opinión propia. Sin URL: no se puede tocar en Instagram.
+- Citar la fuente **al menos una vez dentro del texto**, de preferencia en el primer párrafo, como recurso periodístico y variando la fórmula: "Según informó Nintenderos…", "según el medio especializado…", "según la propia Nintendo…". No hace falta repetirla en cada párrafo (queda exagerado). Si es rumor o filtración, decirlo y atribuirlo. Lo que es opinión propia, marcarlo ("nuestra lectura"). Sin URL: no se puede tocar en Instagram.
 - Hashtags en una sola línea al final: 6–7. Juego/franquicia + empresa + genéricos (`#gamers #noticias #juegos`). Sin duplicar variantes (`#gamer`/`#gamers`).
 - Nunca inventar datos: todo sale de la fuente linkeada en la candidata. Si hay rumor, decirlo como rumor.
 
