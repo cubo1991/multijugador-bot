@@ -14,6 +14,7 @@ Formato de `queue/*.json`:
 ```json
 { "caption": "texto + hashtags", "image": "media/AAAA-MM-DD-slug.jpg", "approved": false }
 ```
+- Imagen de la card: `python scripts/card.py <url de la nota o imagen> media/AAAA-MM-DD-slug.jpg [verde|azul]` (Pillow, solo local) mete la foto de la noticia en la ventana del fondo de marca y exporta 1080x1080. Usa el `og:image` de la nota; verificar que sea nítida y que no sea un logo.
 - La imagen tiene que ser **JPEG** y estar commiteada en `media/` (el repo debe ser público para que Instagram la lea desde raw.githubusercontent.com) o ser una URL https pública.
 - Probar sin publicar: `DRY_RUN=1 node --env-file=.env scripts/publish.mjs`.
 - Frecuencia objetivo: 1 por día. No encolar más de 1 aprobado a la vez.
@@ -39,7 +40,6 @@ Formato de `queue/*.json`:
 Logos y fondos de feed en el Drive compartido "Multijugador" → carpeta "Marca" (Marca AZUL/VERDE, Fondo Noticias Feed Azul/Verde). Colores: azul oscuro y verde agua, patrón gamer.
 
 ## Pendiente
-- Plantilla de imagen de marca (logo + título sobre el fondo de feed) para las cards.
 - Carruseles y reels: hoy `publish.mjs` solo publica una imagen. Requiere contenedores hijos + `media_type=CAROUSEL` / `REELS` y video en URL pública. A diseñar.
 - Plan de comunicación y tendencias del sector gaming (lo pidió el dueño; se hace después de la plantilla).
 - Fuera de alcance por ahora: respuestas a comentarios.
