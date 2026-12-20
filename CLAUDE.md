@@ -32,7 +32,14 @@ Formato de `queue/*.json`:
 - Local: `.env` (ignorado por git). Nunca imprimir ni commitear el token.
 - Meta app: "Multijugador Bot" (ID 2706574749777689), portfolio Multijugador.
 
+## Uso rápido (desde cualquier computadora)
+`git clone https://github.com/cubo1991/multijugador-bot`, abrir Claude Code en la carpeta y escribir `/posteo`. No hace falta `.env`: la publicación corre en GitHub Actions con los secrets. Para el push hace falta `gh auth login` (o credenciales de git) con permiso sobre el repo.
+
+## Marca
+Logos y fondos de feed en el Drive compartido "Multijugador" → carpeta "Marca" (Marca AZUL/VERDE, Fondo Noticias Feed Azul/Verde). Colores: azul oscuro y verde agua, patrón gamer.
+
 ## Pendiente
-- Plantilla de imagen de marca (logo + título) para las cards.
-- Respuestas a comentarios (hoy casi no hay; se haría en sesión, igual que los posteos).
-- Plan de comunicación / tendencias (lo pidió el dueño para después).
+- Plantilla de imagen de marca (logo + título sobre el fondo de feed) para las cards.
+- Carruseles y reels: hoy `publish.mjs` solo publica una imagen. Requiere contenedores hijos + `media_type=CAROUSEL` / `REELS` y video en URL pública. A diseñar.
+- Plan de comunicación y tendencias del sector gaming (lo pidió el dueño; se hace después de la plantilla).
+- Fuera de alcance por ahora: respuestas a comentarios.
